@@ -1,0 +1,41 @@
+{
+    "options": [
+        {
+            "name": "Eine hand (1 Leben lang)",
+            "weight": 1
+        },
+        {
+            "name": "Keine Items (1 runden)",
+            "weight": 2
+        },
+        {
+            "name": "Random Caracter",
+            "weight": 5
+        },
+        {
+            "name": "Gegener wählt caracter",
+            "weight": 2
+        },
+        {
+            "name": "Keine A Moves",
+            "weight": 1
+        },
+        {
+            "name": "Keine B Moves",
+            "weight": 1
+        },
+        {
+            "name": "B hoch verboten",
+            "weight": 2
+        },
+        {
+            "name": "Glück gehabt",
+            "weight": 1
+        },
+        {
+            "name": "Dein Gegner Dreht",
+            "weight": 1
+        }
+    ],
+    "steam_map": {}
+}

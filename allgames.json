@@ -1,0 +1,61 @@
+{
+    "options": [
+        {
+            "name": "10 kills",
+            "weight": 1
+        },
+        {
+            "name": "2000 geld verdienen",
+            "weight": 1
+        },
+        {
+            "name": "einen boss besiegen",
+            "weight": 1
+        },
+        {
+            "name": "einen verhassten NPC erledigen",
+            "weight": 1
+        },
+        {
+            "name": "ein levelup bekommen",
+            "weight": 1
+        },
+        {
+            "name": "eine fähigkeit freischalten",
+            "weight": 1
+        },
+        {
+            "name": "das game crashen",
+            "weight": 1
+        },
+        {
+            "name": "masssenzerstörung machen",
+            "weight": 1
+        },
+        {
+            "name": "auf 5 arten sterben",
+            "weight": 1
+        },
+        {
+            "name": "ein rennen abschließen",
+            "weight": 1
+        },
+        {
+            "name": "etwas trinken",
+            "weight": 1
+        },
+        {
+            "name": "10km fortbewegen",
+            "weight": 1
+        },
+        {
+            "name": "ein level/runde in einem Maus/tastatur game mit controler schafen/gewinnen (oder umgekehrt)",
+            "weight": 1
+        },
+        {
+            "name": "mission/quest abschließen",
+            "weight": 1
+        }
+    ],
+    "steam_map": {}
+}
